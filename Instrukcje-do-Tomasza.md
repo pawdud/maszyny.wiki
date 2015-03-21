@@ -1,5 +1,5 @@
 1) Technologie
-  a) dodawanie
-  b) edytowanie
-  c) usuwanie
-  d) listowanie
+ a. dodawanie
+ b. edytowanie
+ c. usuwanie
+ d. listowanie
